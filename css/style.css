@@ -36,6 +36,7 @@ a:hover { color: var(--text-muted); }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1.5rem; }
 .grid--skills { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.grid--two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
 
 .skip-link { position: absolute; left: -9999px; top: 0; z-index: 200; padding: .5rem 1rem; background: var(--text); color: var(--bg); }
 .skip-link:focus { left: 0; }
@@ -103,6 +104,7 @@ a:hover { color: var(--text-muted); }
 .badge--progress { --badge-bg: #6B5420; color: var(--text); }
 .badge--concept  { --badge-bg: #264A73; color: var(--text); }
 .badge--design   { --badge-bg: #4A3680; color: var(--text); }
+.badge--complete { --badge-bg: #008000; color: var(--text); }
 
 .tags { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
 .tags li { padding: .15rem .6rem; background: var(--bg); border: 1px solid var(--border); border-radius: 4px; font-size: .82rem; }

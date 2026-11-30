@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subject Name: Assignment Title | Damien Liew</title>
+  <meta name="description" content="School project: Assignment Title for Subject Name by Damien Liew.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="nav__brand" href="index.html#home">Damien Liew</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span class="nav__bar"></span><span class="nav__bar"></span><span class="nav__bar"></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a class="nav__link" href="index.html#home">Home</a></li>
+        <li><a class="nav__link" href="index.html#about">About</a></li>
+        <li><a class="nav__link" href="index.html#projects">Projects</a></li>
+        <li><a class="nav__link" href="index.html#experience">Experience</a></li>
+        <li><a class="nav__link" href="index.html#skills">Skills</a></li>
+        <li><a class="nav__link" href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. Hero: assignment title, subject, status, tags, main image -->
+    <section class="hero" id="project-hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <!-- Status badge: badge--progress, badge--concept or badge--design -->
+          <p class="badge badge--complete">Complete</p>
+          <h1 class="hero__title">3D Modelling Assignment 3</h1>
+          <p class="hero__subtitle">The last assignment for my year 2 semester 1 module: 3D Modelling</p>
+          <ul class="tags">
+            <li>Maya3d</li>
+            <li>Photoshop</li>
+          </ul>
+          <div class="hero__actions" style="margin-top: 1.5rem;">
+            <a class="btn btn--secondary" href="index.html#projects">&larr; Back to projects</a>
+          </div>
+        </div>
+        <img class="hero__photo js-zoom" src="assets/images/TMOD-rendered.png" alt="Main screenshot of Assignment Title" width="640" height="360">
+      </div>
+    </section>
+
+    <!-- 2. Project brief and key specifications -->
+    <section class="section section--alt" id="specifications">
+      <div class="container container--narrow">
+        <h2 class="section__title">Brief &amp; Specifications</h2>
+        <ul class="about__list">
+          <li><strong>The brief:</strong> We were to model 5 modular environment pieces and an assortment of 3d props, which we were to assemble and render</li>
+          <li><strong>Requirements:</strong> A minimum of 5 modular environment pieces and 3 Props, with a total triangle count of 7000</li>
+          <li><strong>Duration:</strong> 2026 July - 2026 August</li>
+          <li><strong>Format:</strong> Solo</li>
+          <li><strong>Platform:</strong> Maya 3d and photoshop</li>
+          <!-- Optional: delete this line if you prefer not to show a grade -->
+          <li><strong>Final grade:</strong> A</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Process: tools, decisions, challenges, images / video -->
+    <section class="section" id="process">
+      <div class="container">
+        <h2 class="section__title">Development Process</h2>
+
+        <div class="container--narrow" style="margin-inline: 0; max-width: 760px;">
+          <h3 class="card__title">Tools and technologies</h3>
+          <ul class="tags" style="margin-bottom: 2rem;">
+            <li>Maya3d</li>
+            <li>Photoshop</li>
+          </ul>
+
+          <h3 class="card__title">Design and technical decisions</h3>
+          <ul class="about__list" style="margin-bottom: 2rem;">
+            <li>Corporate/Industrial Sci Fi theme</li>
+            <li>Heavily inspired by the design of the Corpus enemy faction in warframe</li>
+          </ul>
+
+          <h3 class="card__title">Challenges faced</h3>
+          <ul class="about__list" style="margin-bottom: 2rem;">
+            <li>Designing the modular environment pieces to fit together </li>
+            <li>Lighting the final scene to fit the intended theme</li>
+          </ul>
+        </div>
+
+        <!-- Images (delete this grid if not needed) -->
+        <div class="grid">
+          <article class="card">
+            <img class="card__img js-zoom" src="assets/images/TMOD-editor.png" alt="Describe image 1" width="640" height="360" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">Maya editor view</h3>
+              <p class="card__text">editor view showing Total Scene triangle count below 7000 triangle limit</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card__img js-zoom" src="assets/images/TMOD-rendered.png" alt="Describe image 2" width="640" height="360" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">Rendered view </h3>
+              <p class="card__text">Final render of the assembled scene</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card__img js-zoom" src="assets/images/TMOD-nolights.png" alt="Describe image 3" width="640" height="360" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">editor view of the scene</h3>
+              
+            </div>
+          </article>
+        </div>
+
+        <!-- Optional video (replace VIDEO_ID, or delete this block)
+        <div class="video" style="margin-top: 1.5rem;">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+            title="Assignment Title demo video"
+            loading="lazy"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+        </div>
+        -->
+      </div>
+    </section>
+
+    <!-- 4. Outcome & reflection -->
+    <section class="section section--alt" id="outcome">
+      <div class="container container--narrow">
+        <h2 class="section__title">Outcome &amp; Reflection</h2>
+        <ul class="about__list">
+          <li><strong>Current result:</strong>A satisfactory result(for me), receiving A grade for the subject overall</li>
+          <li><strong>What worked well:</strong>modelling and texturing was a smooth and enjoyable process</li>
+          <li><strong>What I learned:</strong>I've learned that my weakness sits heavily in the lighting aspect of this assignment</li>
+          <li><strong>What I would do differently:</strong>A key change i would make is to spend more time on lighting </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Downloads and links (delete any card you don't need) -->
+    <section class="section" id="downloads">
+      <div class="container">
+        <h2 class="section__title">Downloads &amp; Links</h2>
+        <div class="grid grid--skills">
+          <div class="card card--pad">
+            <h3 class="card__title">Research</h3>
+            <p class="card__text">PPT &middot; 23.3MB</p>
+            <a class="btn btn--secondary" href="assets/documents/3d_modelling_research.pptx" download>Download</a>
+          </div>
+          <div class="card card--pad">
+            <h3 class="card__title">Documentation</h3>
+            <p class="card__text">PPT &middot; 47.6MB</p>
+            <a class="btn btn--secondary" href="assets/documents/3d_modelling_assignment_documentation.pptx" download>Download</a>
+          </div>
+          <div class="card card--pad">
+            <h3 class="card__title">maya3d file</h3>
+            <p class="card__text">Maya Binary &middot; 1.69 MB</p>
+            <a class="btn btn--secondary" href="assets/others/TMOD_assignment3_Damien_Liew_Zhe_Wei.mb" target="_blank" rel="noopener noreferrer">View</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Back to projects -->
+    <section class="section section--alt" id="project-nav">
+      <div class="container">
+        <div class="project-nav">
+          <a class="btn btn--primary" href="index.html#projects">Back to projects</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 Damien Liew</p>
+      <a href="#main">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Expanded image">
+    <button class="lightbox__close" type="button" aria-label="Close image">&times;</button>
+    <img class="lightbox__img" src="" alt="">
+  </dialog>
+  <script src="js/script.js"></script>
+</body>
+</html>
